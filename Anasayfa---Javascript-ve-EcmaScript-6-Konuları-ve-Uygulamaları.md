@@ -4,6 +4,7 @@ Konular 20 bölüme ayrılmıştır. Her bölüm içinde belirtilen konular hakk
 
 Section1: Javascript nedir ve nasıl çalışır? VS Code Kurulumu, Eklentiler ve Live Server Kurulumu yaptık
 
-  Javascript Temelleri - Veri Tipleri, Objeler ve Operatörler
+Section2: Javascript Temelleri - Veri Tipleri, Objeler ve Operatörler
+
 
 
