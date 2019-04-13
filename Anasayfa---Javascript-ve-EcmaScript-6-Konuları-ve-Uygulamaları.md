@@ -1,4 +1,4 @@
-Bu doküman Javascript ve EcmaScript 6+ Konuları ve Uygulamaları hakkında bilgi vermek ve aranan konuların uygulamalarının neleri içerdiği hakkında bilgi vermek amaçlı oluşturulmuştur.
+Bu doküman Javascript ve EcmaScript 6+ Konuları ve Uygulamaları hakkında ve bölümlerde işlenen konuların neleri içerdiği hakkında bilgi vermek amaçlı oluşturulmuştur.
 
 Konular 20 bölüme ayrılmıştır. Her bölüm içinde belirtilen konular hakkında açıklamalar içeren kod örnekleri bulunmaktadır.
 
