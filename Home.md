@@ -6,6 +6,16 @@ Section1: Javascript nedir ve nasıl çalışır? VS Code Kurulumu, Eklentiler v
 
 [Bolum2:](https://github.com/hakangungorbm/es6-code-exams/wiki/Bolum2) Javascript Temelleri - Veri Tipleri, Objeler ve Operatörler
 
+* Veri Tipleri - Number,String,Boolean, Null,Undefined
+* Değişken Tanımlama ve ES6 Standartı (var,let,const farkları)
+* Veri Tiplerini Birbirine Dönüştürme
+* Operatörler ve Math Objesinin Metodları
+* Stringlerin Metodları
+* Template Literal - String Oluşturmakta Yeni Standart
+* Arraylerin Özellikleri
+* Javascriptte Obje Kavramı ve Obje Oluşturma
+* Javascript Zaman Objesi ve Metodları
+
 [Bolum3:](https://github.com/hakangungorbm/es6-code-exams/wiki/Bolum3) Javascript Temelleri - Koşullar, Döngüler,Fonksiyonlar
 
 [Bolum4:](https://github.com/hakangungorbm/es6-code-exams/wiki/Bolum4) Javascript ile DOM Manipulasyonu
