@@ -113,3 +113,16 @@ Section1: Javascript nedir ve nasıl çalışır? VS Code Kurulumu, Eklentiler v
 * Ajax ile Http Requestleri - PUT
 * Ajax ile Http Requestleri - DELETE
 
+[Bolum13:](https://github.com/hakangungorbm/es6-code-exams/wiki/Bolum13) Asenkron Programlama - Part 2 - ES6 - Promise, Fetch
+
+* Callback Cehennemi ve Promise (Konu anlatımı)
+* Promise Yapısı ve Chain (Uygulamalı Örnek)
+* Fetch Kullanımı
+* Fetch ve Promise ile HTTP İstekleri - GET
+* Fetch ve Promise ile HTTP İstekleri - POST
+* fetch ve Promise ile HTTP İstekleri - PUT ve DELETE
+
+[Bolum14:](https://github.com/hakangungorbm/es6-code-exams/wiki/Bolum14) Asenkron Programlama - Part 3- ES7 - Async ve Await
+
+* Async, Await Kullanımı ve Promiselerle İlişkisi
+* Async, Await Yapısıyla HTTP İstekleri
