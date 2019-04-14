@@ -52,18 +52,18 @@ Dikkat: Promise bir objedir. Bu promise in kendi içinde özellikleri ve methodl
 
 **Promise in 5 adımı vardır ve 3 tane durumu vardır.**
 
-1)vaatte bulunma (promise)
-2)bekleme durumu(pending)[1.durum]
-3)başarılı durum (resolved)[2.durum]
-4)başarısız durum (rejected)[3.durum]
-5)hatalı durumu yönetmemiz (error handling) 
+* vaatte bulunma (promise)
+* bekleme durumu(pending)[1.durum]
+* başarılı durum (resolved)[2.durum]
+* başarısız durum (rejected)[3.durum]
+* hatalı durumu yönetmemiz (error handling) 
 
 **Avantajları:**
 
-1) Promise istenilen görevi yerine getirdiğinde değeri değişmez (immutable)
-2) Sadece bir kere başarıya (resolved) ulaşır, veya başarısız (rejected) olur.
-3) Öngörülemeyen hatalar otomatik olarak Promise’i başarısız (rejected) sonuca götürür. Bu da hataları kontrol etme noktasında faydalıdır.
-4) Yapısı gereği, gelecekteki bir değerin göstergesi olduğundan daha güvenilirdir.
+* Promise istenilen görevi yerine getirdiğinde değeri değişmez (immutable)
+* Sadece bir kere başarıya (resolved) ulaşır, veya başarısız (rejected) olur.
+* Öngörülemeyen hatalar otomatik olarak Promise’i başarısız (rejected) sonuca götürür. Bu da hataları kontrol etme noktasında faydalıdır.
+* Yapısı gereği, gelecekteki bir değerin göstergesi olduğundan daha güvenilirdir.
 
 ### Gerçek Hayattan Bir Örnek:
 
@@ -72,8 +72,8 @@ Aslında bilgisayarcıya 1 tane istekte bulunuruz.
 Bilgisayarcı yapabileceğini vaat ederek bilgisayarını alır (promise)
 Biz bilgisayarcı yapabilecek mi, yapamayacak mı diye beklemeye başlarız (pending)
 Bilgisayarcı bize bir müddet sonra dönüş yapar. Bu dönüş 2 türlü olabilir.
-1. Dönüş: Bilgisayarı yaparak olumlu bir dönüş yapar (resolved)
-2. Dönüş: Bilgisayarı yapamayarak olumsuz bir dönüş yapar (rejected)
+**1. Dönüş:** Bilgisayarı yaparak olumlu bir dönüş yapar (resolved)
+**2. Dönüş:** Bilgisayarı yapamayarak olumsuz bir dönüş yapar (rejected)
 
 ### Programlamadan Bir Örnek:
 
@@ -81,16 +81,16 @@ Bir programımız var. Bu programdan bir Rest API ye GET isteğinde bulunuyoruz(
 ve pending durumuna geçiyoruz. Bu getData() fonksiyonu kendi içinde 1 tane PROMISE objesi oluşturur.
 Bu promise objesi içerisindeki 2 değer çok önemlidir. 
 
-- state: pending (Biz bekleme durumunda olduğumuz için değeri pending olur)
-- value: undefined (Henüz bize herhangi bir değer dönmedi.)
+**- state:** pending (Biz bekleme durumunda olduğumuz için değeri pending olur)
+**- value:** undefined (Henüz bize herhangi bir değer dönmedi.)
 
 Bu getData fonksiyonu sorunsuz şekilde veriyi aldı. Veriyi bize promise objesi üzerinden döner.
 Veriyi js içerisinde bulunan RESOLVE(....) fonksiyonu taşır.
 
 Dönen promise objesinin içeriği:
 
-- state: resolved veya fullfilled değerlerini alır (olumlu)
-- value: dönen veri (örnek: 24 sayısı dönüyor)
+**- state:** resolved veya fullfilled değerlerini alır (olumlu)
+**- value:** dönen veri (örnek: 24 sayısı dönüyor)
 
 şeklinde olur.
 
@@ -100,14 +100,14 @@ REJECT(...) fonskiyonu ile döner. Reject fonksiyonu içinde error mesaj da bulu
 
 Dönen promise objesinin değerleri:
 
-- state: rejected (durumun olumsuz oldugunu gösteren değer)
-- value: error   (reject fonksiyonu içindeki error mesaj)
+**- state: **rejected (durumun olumsuz oldugunu gösteren değer)
+**- value:** error   (reject fonksiyonu içindeki error mesaj)
 
 Peki promise objesi döndüğünde bizim programımız bu dönenleri nasıl alacak. Örneğin resolve durumu
 içindeki value değerini nasıl alacak.
 
-Başarılı ise: value yu THEN fonksiyonuyla alırız.
-Başarısız ise: hatayı CATCH fonksiyonuyla alırız
+**Başarılı ise: **value yu THEN fonksiyonuyla alırız.
+**Başarısız ise:** hatayı CATCH fonksiyonuyla alırız
 
 ![Promise yapısı](https://javascript.info/article/promise-basics/promise-resolve-reject@2x.png)
 
