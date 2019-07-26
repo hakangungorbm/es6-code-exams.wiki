@@ -126,3 +126,34 @@ Section1: Javascript nedir ve nasıl çalışır? VS Code Kurulumu, Eklentiler v
 
 * Async, Await Kullanımı ve Promiselerle İlişkisi
 * Async, Await Yapısıyla HTTP İstekleri
+
+[Bolum15:](https://github.com/hakangungorbm/es6-code-exams/wiki/Bolum15) Yandex Translate API Projesi
+
+Icerisinde gecenler:
+* PROTOTYPE, AJAX ve CALLBACK kullanarak yapildi.
+* Yandex Api kullanimi (Key olusturma ve request atma)
+* **onchange **event i (selectlist lerde olusan event i yakalamak icin kullanilir. **addEventListener **yerine)
+* Obje olustururken "firs initialize" yapmak
+* Arrow function'larda bind(this) kullaniminin detayi
+
+[Bolum16:](https://github.com/hakangungorbm/es6-code-exams/wiki/Bolum16) Exchange Rates API Projesi
+
+Icerisinde gecenler:
+* class, Promise, fetch, resolve, reject, then, catch kullanimi
+* input alanina birsey yazildiginda olusan INPUT event i
+
+[Bolum17:](https://github.com/hakangungorbm/es6-code-exams/wiki/Bolum17) Github API Projesi
+
+Icerisinde gecenler:
+* async, await, promise kullanimi
+* Javascript hoisting kullanimi
+* trim(), alert(), confirm()  methodlari
+* async fonksiyonda await ile isaretledigimiz ve fetch request yaptigimiz birden cok requestin soncularini alip hepsini tek json obje olarak tek parca donme
+* Storage kullanimi, JSON.parse() ve JSON.stringify() methodlari
+* getItem(), setItem(), removeItem() adli localStorage methodlari
+* arraya in sonuna icerik ekleyen push() methodu
+* array icersinde parametre olarak verilen objenin varligini kontrol eden indexOf() methodu 
+* sayfa yuklendiginde olusan "DOMContentLoaded" event i
+* static methodlar olusturma ve obje olusturmadan kullanim
+* createElement(), className(), textContent(), innerHTML(), appendChild(), firstElementChild(), remove() gibi html islemleri methodlari
+* removechild() methodu ve while dongusu kullanarak <ul> icerisindeki tum <li> leri silme islemi
