@@ -156,4 +156,4 @@ Icerisinde gecenler:
 * sayfa yuklendiginde olusan "DOMContentLoaded" event i
 * static methodlar olusturma ve obje olusturmadan kullanim
 * createElement(), className(), textContent(), innerHTML(), appendChild(), firstElementChild(), remove() gibi html islemleri methodlari
-* removechild() methodu ve while dongusu kullanarak <ul> icerisindeki tum <li> leri silme islemi
+* removechild() methodu ve while dongusu kullanarak "ul" icerisindeki tum "li" leri silme islemi
