@@ -157,3 +157,15 @@ Icerisinde gecenler:
 * static methodlar olusturma ve obje olusturmadan kullanim
 * createElement(), className(), textContent(), innerHTML(), appendChild(), firstElementChild(), remove() gibi html islemleri methodlari
 * removechild() methodu ve while dongusu kullanarak "ul" icerisindeki tum "li" leri silme islemi
+
+[Bolum18:](https://github.com/hakangungorbm/es6-code-exams/wiki/Bolum18) NPM - NodeJS - cli
+
+Icerisinde gecenler:
+* CLI (Command Line Interface) araci ne ise yarar.
+* Ember-cli aracinin ozellikleri
+* npm nedir ve kurulumu nasil yapilir
+* npm uzerinden indirdigimiz paketleri global ve yerel paketler seklinde install etme
+* npm root –g komutu ile global paketler yukleme ve global paket yolunu windows isletim sistemlerinde sistem degiskenlerine tanitma
+* Package.json Dosyasi ve iceriginin detaylari
+* Package.json icindeki dependencies - script - devDependencies - repository keyleri ve karsiliklari
+* Bir uygulamayı Github veya NPM e yükleme
