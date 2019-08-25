@@ -3,6 +3,7 @@ CLI (Command Line Interface) aracı manuel olarak yapmak zorunda olduğumuz baz�
 Günümüzde çoğu geliştirme ortamının bu tarz CLI araçları bulunuyor.
 **Örnek:** angular-cli , ember-cli
 Not: Ember-cli aracı ember app ve ember addon lar için yukarıda belirtilen görevlerin yanı sıra birçok konuda otomatikleşme sağlar. Ember-cli sayesinde tutarlı bir proje yapısı, güçlü bir addon desteği ve broccoli tabanlı build sistemi sağlar. 
+
 Ember-cli ayrıca asset(varlık) dosyalarınının yönetimi (bunlar images, fonts veya diğer asset ler) ve bu dosyalar üzerinde yapılan sıkıştırma, minify etme, birleştirme gibi işlemleri otomatikleştirir. 
 Örneğin projemizin app/styles dosyası içerisine koyduğumuz .scss dosyaları proje derlendiğinde public/assets dosyası içine alınır. 
 Yine aynı şekilde ES6 veya ES7 ile yazdığımız kodlar ember-cli-babel addon u sayesinde proje derlendiğinde otomatik olarak javascript e dönüştürülür.
