@@ -40,17 +40,19 @@ Projemizin node_modules dizini altinda bulunan babel dizini altindaki komutlar c
 yazarak calistirabiliriz.
 
 Ornek:
-1) ES6+ ile yazilmis JS kodlarimizin bulundugu dosya adi "src" olsun
-2) ES5 e compile olan js kodlarinin bulunacagi dosya adi da "lib" olsun
+1) ES6+ ile yazilmis JS kodlarimizin bulundugu dosya adi **"src"** olsun
+2) ES5 e compile olan js kodlarinin bulunacagi dosya adi da **"lib"** olsun
 
 O halde calistiracagimiz komut:
 
 `\.node_modules\.bin\babel src -d lib`
 
-seklinde olur.
+seklinde olur. Bu sayede "src" dizinindeki butun ES6+ .js dosyalari ayni isimle "lib" dizinine eklenir.
 
-Not: Babel'in kendi sitesinde bulunan "Setup" basligi altinda babeli hangi ortamda kullaniyorsak secer ve o ortamda babel i nasil kullanmamiz gerektigini gorebiliriz. Ornek ben babel i CLI uzerinden kullaniyorum. O yuzden setup sayfasindan CLI i sectim. Orada "usage" kisminda babel i nasil kullanmam gerektigini anlatiyor.
+Not: Babel'in kendi sitesinde bulunan **"Setup" **basligi altinda babeli hangi ortamda kullaniyorsak secer ve o ortamda babel i nasil kullanmamiz gerektigini gorebiliriz. Ornek ben babel i CLI uzerinden kullaniyorum. O yuzden setup sayfasindan CLI i sectim. Orada **"usage"** kisminda babel i nasil kullanmam gerektigini anlatiyor.
 
 
+Not: Babel'in sitesinde bulunan **"Try it out"** kisminda **"presets"** baslikli bir bolum bulunur. Bu bolumde ES6+ ile yazdigimiz kodlarin ecmascript in hangi versiyonuna compile edecegini seceriz. Yani babel ES6+ ile yazilmis bir kodu hangi tipe cevirecegini soylersek bilir.
 
+Bizde yine ayni bu sekilde projelerimizde ES6+ ile yazdigimiz kodlarimizi babel kullanarak compile etmek istersek bunu belirtiriz. presets ayarlari gibi tum babel ayarlarımızı, **.babelrc** konfigurasyon dosyasi olusturarak icerisine yazdığımız obje tanımlamalariyla yapıyoruz.
 
