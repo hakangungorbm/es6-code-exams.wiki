@@ -6,13 +6,13 @@ Babel i Projelerde Kullanma
 
 Babel ı projelerimizde kullanmak için öncelikle paketlerini projemize dahil etmemiz gerekiyor. Bu paketler:
 
-@babel/cli
+@babel/cli         (Cli kullanabilmemiz icin)
 
-@babel/core
+@babel/core         (Babel in core derleyici paketi)
 
 @babel/polyfill
 
-@babel/preset-env
+@babel/preset-env   (presetler tanimlayabilmemiz icin ES3 - ES5 - Typescript gibi)
 
 
 Bu 4 paketi development dependency olarak indiririz. Çünkü bu paketlere sadece development aşamasında ihtiyacımız olacak. 
@@ -54,5 +54,27 @@ Not: Babel'in kendi sitesinde bulunan **"Setup" **basligi altinda babeli hangi o
 
 Not: Babel'in sitesinde bulunan **"Try it out"** kisminda **"presets"** baslikli bir bolum bulunur. Bu bolumde ES6+ ile yazdigimiz kodlarin ecmascript in hangi versiyonuna compile edecegini seceriz. Yani babel ES6+ ile yazilmis bir kodu hangi tipe cevirecegini soylersek bilir.
 
-Bizde yine ayni bu sekilde projelerimizde ES6+ ile yazdigimiz kodlarimizi babel kullanarak compile etmek istersek bunu belirtiriz. presets ayarlari gibi tum babel ayarlarımızı, **.babelrc** konfigurasyon dosyasi olusturarak icerisine yazdığımız obje tanımlamalariyla yapıyoruz.
+Bizde yine ayni bu sekilde projelerimizde ES6+ ile yazdigimiz kodlarimizi babel kullanarak compile etmek istersek bunu belirtiriz. presets ayarlari gibi tum babel ayarlarımızı, **.babelrc** konfigurasyon dosyasi olusturarak icerisine yazdığımız obje tanımlamalariyla yapıyoruz. Simdi .babelrc isimli bir dosya olusturup icerisine:
 
+{
+  "presets": ["@babel/preset-env"]
+}
+
+komutunu yapistiriyorum. Biz presets icin @babel/preset-env paketini kullanmasini soyledik. Bu paketi indirmistik daha once.
+
+Son adim olarak:
+
+Biz projemizin package.json dosyasinda bulunan scripts alanina build keyi ile babel komutunu ekleriz. Bu sayede her seferinde uzun uzun babel komutunu calistirmayiz. Onun yerine npm run build dememiz yeterli olur.
+
+Ornek script:
+
+  {
+    "name": "my-project",
+    "version": "1.0.0",
+  "scripts": {
+   "build": "babel src -d lib"           // Calistirilacak babel komutu
+  },
+    "devDependencies": {
+      "babel-cli": "^7.0.0"
+  }
+  }
