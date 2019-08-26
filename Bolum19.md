@@ -52,19 +52,21 @@ seklinde olur. Bu sayede "src" dizinindeki butun ES6+ .js dosyalari ayni isimle 
 Not: Babel'in kendi sitesinde bulunan **"Setup" **basligi altinda babeli hangi ortamda kullaniyorsak secer ve o ortamda babel i nasil kullanmamiz gerektigini gorebiliriz. Ornek ben babel i CLI uzerinden kullaniyorum. O yuzden setup sayfasindan CLI i sectim. Orada **"usage"** kisminda babel i nasil kullanmam gerektigini anlatiyor.
 
 
-Not: Babel'in sitesinde bulunan **"Try it out"** kisminda **"presets"** baslikli bir bolum bulunur. Bu bolumde ES6+ ile yazdigimiz kodlarin ecmascript in hangi versiyonuna compile edecegini seceriz. Yani babel ES6+ ile yazilmis bir kodu hangi tipe cevirecegini soylersek bilir.
+Not: Babel'in sitesinde bulunan **"Try it out"** kisminda **"presets"** baslikli bir bolum bulunur. Bu bolumde ES6+ ile yazdigimiz kodlarin ecmascript in hangi versiyonuna compile edecegini seceriz. Yani babel ES6+ ile yazilmis bir kodu hangi tipe cevirecegini soyleriz.
 
-Bizde yine ayni bu sekilde projelerimizde ES6+ ile yazdigimiz kodlarimizi babel kullanarak compile etmek istersek bunu belirtiriz. presets ayarlari gibi tum babel ayarlarımızı, **.babelrc** konfigurasyon dosyasi olusturarak icerisine yazdığımız obje tanımlamalariyla yapıyoruz. Simdi .babelrc isimli bir dosya olusturup icerisine:
+Bizde projelerimizde ayni bu sekilde ES6+ ile yazdigimiz kodlarimizi babel kullanarak compile etmek istersek bunu belirtiriz. preset-env ayarlari gibi tum babel ayarlarımızı, **.babelrc** konfigurasyon dosyasi olusturarak icerisine yazdığımız obje tanımlamalariyla yapıyoruz.
 
-{
-  "presets": ["@babel/preset-env"]
-}
+Simdi .babelrc isimli bir dosya olusturup icerisine:
 
-komutunu yapistiriyorum. Biz presets icin @babel/preset-env paketini kullanmasini soyledik. Bu paketi indirmistik daha once.
+`{`
+  `"presets": ["@babel/preset-env"]`
+`}`
+
+komutunu yapistiriyorum. Biz presets icin **@babel/preset-env** paketini kullanmasini soyledik. Bu paketi indirmistik daha once.
 
 Son adim olarak:
 
-Biz projemizin package.json dosyasinda bulunan scripts alanina build keyi ile babel komutunu ekleriz. Bu sayede her seferinde uzun uzun babel komutunu calistirmayiz. Onun yerine npm run build dememiz yeterli olur.
+Biz projemizin **package.json** dosyasinda bulunan scripts alanina build keyi ile babel komutunu ekleriz. Bu sayede her seferinde uzun uzun babel komutunu calistirmayiz. Onun yerine npm run build dememiz yeterli olur.
 
 Ornek script:
 
@@ -90,9 +92,14 @@ Ornek script:
 
     `"@babel/core": "^7.0.0-rc.1",`
 
-
     `"@babel/preset-env": "^7.0.0-rc.1",`
 
   `}`
 
 `}`
+
+Son olarak ES6+ ile kodlarimizi yazdik. Artik babel kullanarak derleyecegiz. Komut satirina:
+
+`npm run build`
+
+yazarak compile edebiliriz. Bu build in karsiligini package.json dosyasina script bolumune ekledik. Unutmayalim.
