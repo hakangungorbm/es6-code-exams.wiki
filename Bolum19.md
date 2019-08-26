@@ -104,7 +104,7 @@ Son olarak ES6+ ile kodlarimizi yazdik. Artik babel kullanarak derleyecegiz. Kom
 
 yazarak compile edebiliriz. Bu build in karsiligini package.json dosyasina script bolumune ekledik. Unutmayalim.
 
-# WebPack Kullanimi
+# WebPack
 
 Webpack modern javascript uygulamalari icin statik modul bundler dır (baglayici). Modulleri birbirine baglar. Webpack js dunyasinda oldukca onemlidir. Webpack oldukca kapsamli bir moduldur. Cok fazla ozelligi vardir. Projelerimizde bircok .js dosyasi olabilir. Bu .js dosyalari birbirlerini surekli kullanabilir. .js dosyalarinin birbirini kullanmasi modul kavramini ortaya cikartiyor.  Cok fazla .js dosyasini ayni anda yuklememiz performans kayiplarina sebep oluyor ve projemiz karmasik bir hale geliyor.
 
@@ -167,13 +167,19 @@ Webpack config dosyalarinin yazimi biraz uzun oldugu icin otomatik biryerden ala
       `rules: [`
 
         `{`
-          `test: /\.css$/,`
+           `test: /\.js$/,`
 
-          `use: [`
+           `exclude: /(node_modules)/,`
 
-            `'style-loader',`
+           `use: [`
 
-            `'css-loader'`
+              `'loader : babel-loader',`
+
+                 `'options: {`
+
+                    `presets: ['@babel/preset-env'],`
+
+                 `},`
 
           `]`
 
