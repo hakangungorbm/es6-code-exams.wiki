@@ -221,3 +221,28 @@ Not: path icindeki **__dirname** komutu bizim uzerinde calistigimiz projenin yol
 
 satiri ile su anki modumuzun development oldugunu belirtiriz.
 
+**Modules** kismina geldigimizde **babel-loader** karsimiza cikiyor.
+
+`'loader : babel-loader'`
+
+satiri ile **webpack** e sen loader olarak **babel-loader** i kullan diyoruz.
+
+`presets: ['@babel/preset-env']`
+
+satiri ile **webpack **e sen babel compile ini **babel/preset-env** a gore yap diyoruz.
+
+Daha da altta olan .png/.gif ve loader kisimlari da fotograflar icin config ayarlari olmus oluyor. Boyle boyle kurallar ekleyerek css, js, image, assets dosyalari uzerinde yapacagimiz task leri webpack ile otomatiklestirebiliriz.
+
+Simdi webpack i kullanabiliriz.
+
+Bu haliyle projemizin ana dizininde console acip **webpack **komutunu girersek babel da oldugu gibi hata aliriz. Sebebi bizim webpack i local olarak kurmus olmamizdir.
+
+Babel da yaptigimiz islemin bir benzerini burada yapar ve local olarak calismasi icin package.json dosyamiza
+
+  `"scripts": {`
+
+    `"build": "webpack",`
+
+  `},`
+
+
