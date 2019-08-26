@@ -265,3 +265,41 @@ Modul aslinda bir .js dosyasi olarak dusunulebilir ve biz bu .js dosyasi icinden
 Ornegin bizim hakan.js diye bir .js dosyamiz var ve bunun icerisinde tanimladigimiz bir fonksiyonu baska bir .js dosyasinda kullanilabilir kilmak istiyorum.
 
 Bunun icin hakan.js icerisinde `module.exports`  komutunu kullaniriz.
+
+A) Normalde siradan bir fonksiyonu bir .js dosyasi icinde asagidaki sekilde tanimlariz.
+
+// greetings.js
+
+sayHelloInEnglish = function() {
+return "Hello";
+};
+
+sayHelloInSpanish = function() {
+return "Hola";
+};
+
+B) Bu tanimladigimiz foksiyonu export etmek istiyorsak asagidaki sekilde degistiririz.
+
+// greetings.js
+
+var exports = module.exports = {};    // degisken tanimladik
+
+exports.sayHelloInEnglish = function() {
+return "HELLO";
+};
+
+exports.sayHelloInSpanish = function() {
+return "Hola";
+};
+
+Veya daha yaygin bir yontem olan asagidaki sekliyle kullanabiliriz.
+
+module.exports = {
+sayHelloInEnglish: function() {
+return "HELLO";
+},
+
+sayHelloInSpanish: function() {
+return "Hola";
+}
+};
