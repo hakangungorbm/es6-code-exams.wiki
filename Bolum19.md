@@ -10,7 +10,7 @@ Babel ı projelerimizde kullanmak için öncelikle paketlerini projemize dahil e
 
 @babel/core         (Babel in core derleyici paketi)
 
-@babel/polyfill
+@babel/polyfill     (ES7 deki async ve await in compile olması için paket )
 
 @babel/preset-env   (presetler tanimlayabilmemiz icin ES3 - ES5 - Typescript gibi)
 
@@ -103,3 +103,33 @@ Son olarak ES6+ ile kodlarimizi yazdik. Artik babel kullanarak derleyecegiz. Kom
 `npm run build`
 
 yazarak compile edebiliriz. Bu build in karsiligini package.json dosyasina script bolumune ekledik. Unutmayalim.
+
+# WebPack Kullanimi
+
+Webpack modern javascript uygulamalari icin statik modul bundler dır (baglayici). Modulleri birbirine baglar. Webpack js dunyasinda oldukca onemlidir. Webpack oldukca kapsamli bir moduldur. Cok fazla ozelligi vardir. Projelerimizde bircok .js dosyasi olabilir. Bu .js dosyalari birbirlerini surekli kullanabilir. .js dosyalarinin birbirini kullanmasi modul kavramini ortaya cikartiyor.  Cok fazla .js dosyasini ayni anda yuklememiz performans kayiplarina sebep oluyor ve projemiz karmasik bir hale geliyor.
+
+Webpack bu sorunlari cozmek icin ortaya cikmis bir tool dur. Daha once alt alta yazdigimiz js dosyalarini (ilkel yontem) birbirlerine import ederek (modern yontem) kullanabiliriz. Sayfamiz yuklendiginde butun js dosyalari yuklenmez. Sadece ihtiyac aninda yuklenir. Bu islem webpack modulu sayesinde olur. Tum dosyalar duzenli tek bir dosya haline gelir. 
+
+Bazen hangi js dosyasi icerisinden hangi .js dosyasi cagiriliyordu gibi konulari takip etmek zorlasabiliyor. Webpack kendisi bu isi organize ediyor. Bizim yerimize gerek olan js dosyasini gerek olan yerde cagiriyor. Her sayfa yuklendiginde o sayfa icin yuklenecek olan .js dosyasi icin bagimlilik graph i ortaya cikartiyor. O sayfada ihtiyac olan .js dosyasi ve bu dosya icine import edilmis .js dosyalarini graph tan buluyor ve bu sayede sadece kullanilan .js dosyalarini yukluyor.
+
+
+
+Webpack i kullanarak projenin sonunda scriptlerimizi, style dosyalarimizi, assets lerimizi ve image lerimizi  bundle edebilir.
+
+Webpack i ve babel i birlikte kullanabiliriz. Babel loader modulu bunu sağlar.
+
+`npm install babel-loader`
+
+komutu ile babel-loader modülünü yükleriz. Bu modül sayesinde web pack kendi içinde babel i kullanır.
+
+## Web Pack Kullanımı
+
+1. İlk önce package.json dosyası oluştururuz.
+ 
+`npm init`
+
+2. Babel in asagidaki paketlerini yukleriz.
+
+`npm instal@babel/core @babelpolyfill @babel/present-env @babel/cli babel-loader --save-dev`
+
+Webpack **babel-loader** sayesinde babel ile iletisime gececek ve babel i kullanarak bundle ettigi kodlari ES5 e gore compile edecek.
