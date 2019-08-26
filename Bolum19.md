@@ -68,13 +68,13 @@ Biz projemizin package.json dosyasinda bulunan scripts alanina build keyi ile ba
 
 Ornek script:
 
-  {
-    "name": "my-project",
-    "version": "1.0.0",
-  "scripts": {
-   "build": "babel src -d lib"           // Calistirilacak babel komutu
-  },
-    "devDependencies": {
-      "babel-cli": "^7.0.0"
-  }
-  }
+`{`
+    `"name": "my-project",`
+    `"version": "1.0.0",`
+  `"scripts": {`
+   `"build": "babel src -d lib"           // Calistirilacak babel komutu`
+   `},`
+    `"devDependencies": {`
+      `"babel-cli": "^7.0.0"`
+   `}`
+`}`
