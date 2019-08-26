@@ -7,9 +7,13 @@ Babel i Projelerde Kullanma
 Babel ı projelerimizde kullanmak için öncelikle paketlerini projemize dahil etmemiz gerekiyor. Bu paketler:
 
 @babel/cli
+
 @babel/core
+
 @babel/polyfill
+
 @babel/preset-env
+
 
 Bu 4 paketi development dependency olarak indiririz. Çünkü bu paketlere sadece development aşamasında ihtiyacımız olacak. 
 
