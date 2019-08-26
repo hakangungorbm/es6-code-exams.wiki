@@ -146,17 +146,21 @@ Webpack config dosyalarinin yazimi biraz uzun oldugu icin otomatik biryerden ala
 
 ` const path = require('path');`
 
+` const webpack = require('webpack');`
+
   `module.exports = {`
 
-    `entry: './src/index.js',`
+    `entry: ['@babel/polyfill' , './src/index.js'],`
 
     `output: {`
 
       `filename: 'bundle.js',`
 
-      `path: path.resolve(__dirname, 'dist')`
+      `path: path.resolve(__dirname, 'bundles')`
 
     `},`
+
+   `mode: "development",`
 
     `module: {`
 
@@ -189,5 +193,25 @@ Webpack config dosyalarinin yazimi biraz uzun oldugu icin otomatik biryerden ala
 
   `};`
 
-asdf
+Yukaridaki config dosyasinin icinde bizim icin onemli olan kisimlari tek tek inceleyelim.
+
+`entry: ['@babel/polyfill' , './src/index.js']`
+
+satirinda webpack in **entry** kismina array veriyoruz. Ilk olarak ./src/index.js kisminda **src** altindaki **index.js** dosyasina bakmasini soyleriz. async - await yapisini dikkate almasi gerektiginide yine @babel/polyfill kismi ile belirtiriz.
+
+`output: {`
+
+      `filename: 'bundle.js',`
+
+      `path: path.resolve(__dirname, 'bundles')`
+
+`},`
+
+kodlari ile **bundles **dosyasi icine birlestir ve birlestirilmis dosyanin adi **bundle.js** olsun diyoruz.
+
+Not: path icindeki **__dirname** komutu bizim uzerinde calistigimiz projenin yolunu verir. Biz path satiri ile bizim projemizin bulundugu yerin icine **"bundles"** adinda dosya olustur deriz.
+
+`mode: "development"`
+
+satiri ile su anki modumuzun development oldugunu belirtiriz.
 
