@@ -268,38 +268,73 @@ Bunun icin hakan.js icerisinde `module.exports`  komutunu kullaniriz.
 
 A) Normalde siradan bir fonksiyonu bir .js dosyasi icinde asagidaki sekilde tanimlariz.
 
-// greetings.js
+`// greetings.js`
 
-sayHelloInEnglish = function() {
-return "Hello";
-};
+`sayHelloInEnglish = function() {`
+`return "Hello";`
+`};`
 
-sayHelloInSpanish = function() {
-return "Hola";
-};
+`sayHelloInSpanish = function() {`
+`return "Hola";`
+`};`
 
 B) Bu tanimladigimiz foksiyonu export etmek istiyorsak asagidaki sekilde degistiririz.
 
-// greetings.js
+`// greetings.js`
 
-var exports = module.exports = {};    // degisken tanimladik
+`var exports = module.exports = {};    // degisken tanimladik`
 
-exports.sayHelloInEnglish = function() {
-return "HELLO";
-};
+`exports.sayHelloInEnglish = function() {`
+`return "HELLO";`
+`};`
 
-exports.sayHelloInSpanish = function() {
-return "Hola";
-};
+`exports.sayHelloInSpanish = function() {`
+`return "Hola";`
+`};`
 
-Veya daha yaygin bir yontem olan asagidaki sekliyle kullanabiliriz.
+C) veya daha yaygin bir yontem olan asagidaki sekliyle kullanabiliriz.
 
-module.exports = {
-sayHelloInEnglish: function() {
-return "HELLO";
-},
+`module.exports = {`
+`sayHelloInEnglish: function() {`
+`return "HELLO";`
+`},`
 
-sayHelloInSpanish: function() {
-return "Hola";
-}
-};
+`sayHelloInSpanish: function() {`
+`return "Hola";`
+`}`
+`};`
+
+## Export ettigimiz fonksiyon veya objeyi baska bir .js dosyasi icine import etme
+
+Bu islem icin Nodejs in **import** anahtar kelimesini kullaniriz.
+
+Ornegin greetings.js icerisinden export ettigimiz bir veriyi main.js dosyasi icinde import etmek icin
+
+A) Temel yontem:
+
+// main.js
+`var greetings = require("./greetings.js");`
+
+B) Alternatif yontem:
+
+`// main.js`
+`var greetings = {`
+`sayHelloInEnglish: function() {`
+`return "HELLO";`
+`},`
+
+`sayHelloInSpanish: function() {`
+`return "Hola";`
+`}`
+`};`
+
+seklinde 2 farkli yontem ile import ederiz. Artik import ettigimiz veri kullanacagimiz .js dosyasinin public bir fonksiyonuymus gibi kullanilabilir.
+
+`// main.js`
+`var greetings = require("./greetings.js");`
+
+`// "Hello"`
+`greetings.sayHelloInEnglish();`
+
+`// "Hola"`
+`greetings.sayHelloInSpanish();`
