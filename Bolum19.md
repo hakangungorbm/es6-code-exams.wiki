@@ -1,8 +1,12 @@
-# Babel nedir ve kullanımı
+# Babel Nedir?
 
 Babel, EcmaScript6+ ile yazdığımız kodları Örnek: Map(), async, class vb tüm tarayıcıların anlayabilmesi için ES5 e derleyen bir compiler (diğer adıyla: transpiler ) aracıdır.
 
-Babel i Projelerde Kullanma
+Bilgi:
+
+Not: Javascript in EcmaScript serisi ile son gelismelerini https://github.com/tc39/ecma262 adresinden takip edebiliriz.
+
+## Babel i Projelerde Kullanma
 
 Babel ı projelerimizde kullanmak için öncelikle paketlerini projemize dahil etmemiz gerekiyor. Bu paketler:
 
@@ -64,11 +68,11 @@ Simdi .babelrc isimli bir dosya olusturup icerisine:
 
 komutunu yapistiriyorum. Biz presets icin **@babel/preset-env** paketini kullanmasini soyledik. Bu paketi indirmistik daha once.
 
-Son adim olarak:
+**Son adim olarak:**
 
 Biz projemizin **package.json** dosyasinda bulunan scripts alanina build keyi ile babel komutunu ekleriz. Bu sayede her seferinde uzun uzun babel komutunu calistirmayiz. Onun yerine npm run build dememiz yeterli olur.
 
-Ornek script:
+**Ornek script:**
 
 `{`
   `"name": "my-app",`
@@ -124,11 +128,11 @@ komutu ile babel-loader modülünü yükleriz. Bu modül sayesinde web pack kend
 
 ## Web Pack Kullanımı
 
-1. İlk önce package.json dosyası oluştururuz.
+**1. İlk önce package.json dosyası oluştururuz.**
  
 `npm init`
 
-2. Babel in asagidaki paketlerini yukleriz.
+**2. Babel in asagidaki paketlerini yukleriz.**
 
 `npm instal@babel/core @babelpolyfill @babel/present-env babel-loader --save-dev`
 
@@ -136,11 +140,11 @@ Webpack **babel-loader** sayesinde babel ile iletisime gececek ve babel i kullan
 
 Dikkat: Babel CLI i yuklemedik.
 
-3. Webpack in cli ini ve kendisini indiririz.
+**3. Webpack in cli ini ve kendisini indiririz.**
 
 `npm install webpack-cli webpack --save-dev`
 
-4. Webpack in configuration dosyasini olustururuz. (webpack.config.js)
+**4. Webpack in configuration dosyasini olustururuz. (webpack.config.js)**
 
 Webpack config dosyalarinin yazimi biraz uzun oldugu icin otomatik biryerden alabiliriz. Sonra kendimize gore uyarlayabiliriz. Ornek bir config dosyasi:
 
@@ -215,7 +219,7 @@ satirinda webpack in **entry** kismina array veriyoruz. Ilk olarak ./src/index.j
 
 kodlari ile **bundles **dosyasi icine birlestir ve birlestirilmis dosyanin adi **bundle.js** olsun diyoruz.
 
-Not: path icindeki **__dirname** komutu bizim uzerinde calistigimiz projenin yolunu verir. Biz path satiri ile bizim projemizin bulundugu yerin icine **"bundles"** adinda dosya olustur deriz.
+**Not:** path icindeki **__dirname** komutu bizim uzerinde calistigimiz projenin yolunu verir. Biz path satiri ile bizim projemizin bulundugu yerin icine **"bundles"** adinda dosya olustur deriz.
 
 `mode: "development"`
 
@@ -233,7 +237,7 @@ satiri ile **webpack **e sen babel compile ini **babel/preset-env** a gore yap d
 
 Daha da altta olan .png/.gif ve loader kisimlari da fotograflar icin config ayarlari olmus oluyor. Boyle boyle kurallar ekleyerek css, js, image, assets dosyalari uzerinde yapacagimiz task leri webpack ile otomatiklestirebiliriz.
 
-Sonrasinda;
+**Sonrasinda;**
 
 Bu haliyle projemizin ana dizininde console acip **webpack **komutunu girersek babel da oldugu gibi hata aliriz. Sebebi bizim webpack i local olarak kurmus olmamizdir.
 
@@ -267,7 +271,7 @@ Ornegin bizim hakan.js diye bir .js dosyamiz var ve bunun icerisinde tanimladigi
 Bunun icin hakan.js icerisinde `module.exports`  komutunu kullaniriz.
 
 
-A) Normalde siradan bir fonksiyonu bir .js dosyasi icinde asagidaki sekilde tanimlariz.
+**A) Normalde siradan bir fonksiyonu bir .js dosyasi icinde asagidaki sekilde tanimlariz.**
 
 
 `// greetings.js`
@@ -281,7 +285,7 @@ A) Normalde siradan bir fonksiyonu bir .js dosyasi icinde asagidaki sekilde tani
 `};`
 
 
-B) Bu tanimladigimiz foksiyonu export etmek istiyorsak asagidaki sekilde degistiririz.
+**B) Bu tanimladigimiz foksiyonu export etmek istiyorsak asagidaki sekilde degistiririz.**
 
 
 `// greetings.js`
@@ -297,7 +301,7 @@ B) Bu tanimladigimiz foksiyonu export etmek istiyorsak asagidaki sekilde degisti
 `};`
 
 
-C) veya daha yaygin bir yontem olan asagidaki sekliyle kullanabiliriz.
+**C) veya daha yaygin bir yontem olan asagidaki sekliyle kullanabiliriz.**
 
 
 `module.exports = {`
@@ -317,14 +321,14 @@ Bu islem icin Nodejs in **import** anahtar kelimesini kullaniriz.
 Ornegin greetings.js icerisinden export ettigimiz bir veriyi main.js dosyasi icinde import etmek icin
 
 
-A) Temel yontem:
+**A) Temel yontem:**
 
 
 // main.js
 `var greetings = require("./greetings.js");`
 
 
-B) Alternatif yontem:
+**B) Alternatif yontem:**
 
 
 `// main.js`
