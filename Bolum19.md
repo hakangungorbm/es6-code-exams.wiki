@@ -266,7 +266,9 @@ Ornegin bizim hakan.js diye bir .js dosyamiz var ve bunun icerisinde tanimladigi
 
 Bunun icin hakan.js icerisinde `module.exports`  komutunu kullaniriz.
 
+
 A) Normalde siradan bir fonksiyonu bir .js dosyasi icinde asagidaki sekilde tanimlariz.
+
 
 `// greetings.js`
 
@@ -278,7 +280,9 @@ A) Normalde siradan bir fonksiyonu bir .js dosyasi icinde asagidaki sekilde tani
 `return "Hola";`
 `};`
 
+
 B) Bu tanimladigimiz foksiyonu export etmek istiyorsak asagidaki sekilde degistiririz.
+
 
 `// greetings.js`
 
@@ -292,7 +296,9 @@ B) Bu tanimladigimiz foksiyonu export etmek istiyorsak asagidaki sekilde degisti
 `return "Hola";`
 `};`
 
+
 C) veya daha yaygin bir yontem olan asagidaki sekliyle kullanabiliriz.
+
 
 `module.exports = {`
 `sayHelloInEnglish: function() {`
@@ -310,12 +316,16 @@ Bu islem icin Nodejs in **import** anahtar kelimesini kullaniriz.
 
 Ornegin greetings.js icerisinden export ettigimiz bir veriyi main.js dosyasi icinde import etmek icin
 
+
 A) Temel yontem:
+
 
 // main.js
 `var greetings = require("./greetings.js");`
 
+
 B) Alternatif yontem:
+
 
 `// main.js`
 `var greetings = {`
@@ -331,10 +341,13 @@ B) Alternatif yontem:
 seklinde 2 farkli yontem ile import ederiz. Artik import ettigimiz veri kullanacagimiz .js dosyasinin public bir fonksiyonuymus gibi kullanilabilir.
 
 `// main.js`
+
 `var greetings = require("./greetings.js");`
 
 `// "Hello"`
+
 `greetings.sayHelloInEnglish();`
 
 `// "Hola"`
+
 `greetings.sayHelloInSpanish();`
