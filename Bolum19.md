@@ -233,7 +233,7 @@ satiri ile **webpack **e sen babel compile ini **babel/preset-env** a gore yap d
 
 Daha da altta olan .png/.gif ve loader kisimlari da fotograflar icin config ayarlari olmus oluyor. Boyle boyle kurallar ekleyerek css, js, image, assets dosyalari uzerinde yapacagimiz task leri webpack ile otomatiklestirebiliriz.
 
-Simdi webpack i kullanabiliriz.
+Sonrasinda;
 
 Bu haliyle projemizin ana dizininde console acip **webpack **komutunu girersek babel da oldugu gibi hata aliriz. Sebebi bizim webpack i local olarak kurmus olmamizdir.
 
@@ -241,8 +241,27 @@ Babel da yaptigimiz islemin bir benzerini burada yapar ve local olarak calismasi
 
   `"scripts": {`
 
-    `"build": "webpack",`
+    `"build": "webpack --watch",`
 
   `},`
 
+seklinde build task i ekleriz. Simdi webpack i kullanabiliriz. `--watch` komutu sayesinde dosyalari izleyecek. Js dosyalarinda bir degisiklik oldugunda webpack otomatik olarak tekrar derleyecek.
 
+`npm run webpack`
+
+komutunu calistirdigimizda webpack calisacak ve sirasiyla
+
+1. index.js e bakacak
+2. tum .js dosyalarini bundle layacak ve bundles dosyasi altinda bundle.js adiyla yeni bir script olusturacak
+
+Biz projemizi uzak sunucuya yuklerken sadece olusan bundle.js dosyasini yukleriz.
+
+# JS Modul Yapisi ve ES6 Modulleri
+
+Modul aslinda bir .js dosyasi olarak dusunulebilir ve biz bu .js dosyasi icinden belli fonksiyonlarimizi belli objelerimizi baska bir js dosyasinda kullanmak icin export edebiliriz.
+
+## CommonJS Modulleri
+
+Ornegin bizim hakan.js diye bir .js dosyamiz var ve bunun icerisinde tanimladigimiz bir fonksiyonu baska bir .js dosyasinda kullanilabilir kilmak istiyorum.
+
+Bunun icin hakan.js icerisinde `module.exports`  komutunu kullaniriz.
