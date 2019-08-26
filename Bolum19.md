@@ -1,0 +1,52 @@
+# Babel nedir ve kullanımı
+
+Babel, EcmaScript6+ ile yazdığımız kodları Örnek: Map(), async, class vb tüm tarayıcıların anlayabilmesi için ES5 e derleyen bir compiler (diğer adıyla: transpiler ) aracıdır.
+
+Babel i Projelerde Kullanma
+
+Babel ı projelerimizde kullanmak için öncelikle paketlerini projemize dahil etmemiz gerekiyor. Bu paketler:
+
+@babel/cli
+@babel/core
+@babel/polyfill
+@babel/preset-env
+
+Bu 4 paketi development dependency olarak indiririz. Çünkü bu paketlere sadece development aşamasında ihtiyacımız olacak. 
+
+**Not:** Birden çok paket ismini yan yana yazarak tek satırda yükleyebiliriz. Aşağıda bunun örneğini görebiliriz.
+
+Bu işlem için şu komutu kullanabiliriz:
+
+`npm install @babel/cli @babel/core @babel/preset-env --save-dev`
+
+--------------------------------------------------------------
+
+**Not: ****@babel/cli paketini** yukledigimiz icin artik komut satirimizda **"babel"** komutunu kullanabiliriz.
+
+**Hatirlatma:** Ember-cli i yukledigimiz zaman komut satirinda "ember serve" gibi bir komut calistirabiliyorduk. Babel inde cli i oldugu icin artik "babel ...." seklinde bir komutu kullanabiliriz.
+
+**Not:** Babel paketlerini projemize yukledigimiz halde komut satirina **"babel"** yazdigimizda hata alabiliriz. Sebebi babel in projemize local olarak eklenmis olmasidir. Ancak babel komutunu calistirdigimizda window bu komutu global de arar. Globalde babel yoktur. O yuzden kendi local babel paketimizi kullanmamiz gerekir.
+
+## Local Paket Olarak Babel'i Kullanmak
+
+Projemizin node_modules dizini altinda bulunan babel dizini altindaki komutlar calistirilir. Bunun icin proje ana dizininde iken komut satirina:
+
+**\.node_modules\.bin\babel ES6+_kodlarinin_dosya_adi -d ES5_kodlarinin_dosya_adi**
+
+yazarak calistirabiliriz.
+
+Ornek:
+1) ES6+ ile yazilmis JS kodlarimizin bulundugu dosya adi "src" olsun
+2) ES5 e compile olan js kodlarinin bulunacagi dosya adi da "lib" olsun
+
+O halde calistiracagimiz komut:
+
+`\.node_modules\.bin\babel src -d lib`
+
+seklinde olur.
+
+Not: Babel'in kendi sitesinde bulunan "Setup" basligi altinda babeli hangi ortamda kullaniyorsak secer ve o ortamda babel i nasil kullanmamiz gerektigini gorebiliriz. Ornek ben babel i CLI uzerinden kullaniyorum. O yuzden setup sayfasindan CLI i sectim. Orada "usage" kisminda babel i nasil kullanmam gerektigini anlatiyor.
+
+
+
+
