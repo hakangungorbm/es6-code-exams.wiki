@@ -144,30 +144,50 @@ Dikkat: Babel CLI i yuklemedik.
 
 Webpack config dosyalarinin yazimi biraz uzun oldugu icin otomatik biryerden alabiliriz. Sonra kendimize gore uyarlayabiliriz. Ornek bir config dosyasi:
 
- const path = require('path');
+` const path = require('path');`
 
-  module.exports = {
-    entry: './src/index.js',
-    output: {
-      filename: 'bundle.js',
-      path: path.resolve(__dirname, 'dist')
-    },
-    module: {
-      rules: [
-        {
-          test: /\.css$/,
-          use: [
-            'style-loader',
-            'css-loader'
-          ]
-        },
-       {
-        test: /\.(png|svg|jpg|gif)$/,
-         use: [
-          'file-loader'
-        ]
-      }
-      ]
-    }
-  };
-Now, when you impor
+  `module.exports = {`
+
+    `entry: './src/index.js',`
+
+    `output: {`
+
+      `filename: 'bundle.js',`
+
+      `path: path.resolve(__dirname, 'dist')`
+
+    `},`
+
+    `module: {`
+
+      `rules: [`
+
+        `{`
+          `test: /\.css$/,`
+
+          `use: [`
+
+            `'style-loader',`
+
+            `'css-loader'`
+
+          `]`
+
+        `},`
+       `{`
+
+        `test: /\.(png|svg|jpg|gif)$/,`
+
+         `use: [`
+
+          `'file-loader'`
+
+        `]`
+      `}`
+      `]`
+    `}`
+
+  `};`
+
+asdf
+
