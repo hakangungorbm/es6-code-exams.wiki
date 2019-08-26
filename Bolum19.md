@@ -130,6 +130,44 @@ komutu ile babel-loader modülünü yükleriz. Bu modül sayesinde web pack kend
 
 2. Babel in asagidaki paketlerini yukleriz.
 
-`npm instal@babel/core @babelpolyfill @babel/present-env @babel/cli babel-loader --save-dev`
+`npm instal@babel/core @babelpolyfill @babel/present-env babel-loader --save-dev`
 
 Webpack **babel-loader** sayesinde babel ile iletisime gececek ve babel i kullanarak bundle ettigi kodlari ES5 e gore compile edecek.
+
+Dikkat: Babel CLI i yuklemedik.
+
+3. Webpack in cli ini ve kendisini indiririz.
+
+`npm install webpack-cli webpack --save-dev`
+
+4. Webpack in configuration dosyasini olustururuz. (webpack.config.js)
+
+Webpack config dosyalarinin yazimi biraz uzun oldugu icin otomatik biryerden alabiliriz. Sonra kendimize gore uyarlayabiliriz. Ornek bir config dosyasi:
+
+ const path = require('path');
+
+  module.exports = {
+    entry: './src/index.js',
+    output: {
+      filename: 'bundle.js',
+      path: path.resolve(__dirname, 'dist')
+    },
+    module: {
+      rules: [
+        {
+          test: /\.css$/,
+          use: [
+            'style-loader',
+            'css-loader'
+          ]
+        },
+       {
+        test: /\.(png|svg|jpg|gif)$/,
+         use: [
+          'file-loader'
+        ]
+      }
+      ]
+    }
+  };
+Now, when you impor
