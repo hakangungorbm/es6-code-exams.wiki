@@ -7,6 +7,7 @@ Section1: Javascript nedir ve nasıl çalışır? VS Code Kurulumu, Eklentiler v
 [Bolum2:](https://github.com/hakangungorbm/es6-code-exams/wiki/Bolum2) Javascript Temelleri - Veri Tipleri, Objeler ve Operatörler
 
 * Veri Tipleri - Number,String,Boolean, Null,Undefined
+* unary plus (+) operator
 * Değişken Tanımlama ve ES6 Standartı (var,let,const farkları)
 * Veri Tiplerini Birbirine Dönüştürme
 * Operatörler ve Math Objesinin Metodları
