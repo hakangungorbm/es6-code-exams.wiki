@@ -6,12 +6,13 @@ Konular 20 bölüme ayrılmıştır. Her bölüm içinde belirtilen konular hakk
 
 Javascript nedir ve nasıl çalışır? VS Code Kurulumu, Eklentiler ve Live Server Kurulumu yaptık
 
-**Not:** Command Prompt da proje ana dizininde iken (Örnek: C:/Angular/YeniProje): `code .`  komutu ile projemizi VSCode editöründe açabiliriz.
+**Not:** Command Prompt da proje ana dizininde iken (Örnek: C:/ES6Example/YeniProje): `code .`  komutu ile projemizi VSCode editöründe açabiliriz.
 
 Kullandığım Extension lar: 
-JavaScript (ES6) code snippets
-Live Server
-npm
+
+* JavaScript (ES6) code snippets
+* Live Server
+* npm
 
 Liver Server eklentisi sayesinde projemizde herhangi bir değişiklik yaptığımızda ve kaydettiğimizde değişikliklerimiz doğrudan sayfamıza yansıyacaktır.
 
