@@ -1,8 +1,18 @@
 Bu doküman Javascript ve EcmaScript 6+ Konuları ve Uygulamaları hakkında ve bölümlerde işlenen konuların neleri içerdiği hakkında bilgi vermek amaçlı oluşturulmuştur.
 
 Konular 20 bölüme ayrılmıştır. Her bölüm içinde belirtilen konular hakkında açıklamalar içeren kod örnekleri bulunmaktadır.
+[Bolum1:] VSCode Ayarları
 
-Section1: Javascript nedir ve nasıl çalışır? VS Code Kurulumu, Eklentiler ve Live Server Kurulumu yaptık
+Javascript nedir ve nasıl çalışır? VS Code Kurulumu, Eklentiler ve Live Server Kurulumu yaptık
+
+**Not:** Command Prompt da proje ana dizininde iken (Örnek: C:/Angular/YeniProje): `code .`  komutu ile projemizi VSCode editöründe açabiliriz.
+
+Kullandığım Extension lar: 
+JavaScript (ES6) code snippets
+Live Server
+npm
+
+Liver Server eklentisi sayesinde projemizde herhangi bir değişiklik yaptığımızda ve kaydettiğimizde değişikliklerimiz doğrudan sayfamıza yansıyacaktır.
 
 [Bolum2:](https://github.com/hakangungorbm/es6-code-exams/wiki/Bolum2) Javascript Temelleri - Veri Tipleri, Objeler ve Operatörler
 
